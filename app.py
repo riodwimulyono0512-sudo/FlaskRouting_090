@@ -19,3 +19,6 @@ name=user))
     else:
         user = request.args.get("nm")
         return redirect(url_for("success", name=user))
+
+if _name_ == "_main_":
+    app.run(debug=True)
